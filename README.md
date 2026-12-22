@@ -6,57 +6,31 @@
   </samp>
 </p>
 
-### 🖐 Greetings!
+## Shopify Developer · 5 years · 60+ client projects
 
-## 🧑‍🎓 I'm a front-end developer, and my main focus is developing 🛍️ Shopify themes.
+I build Online Store 2.0 themes, custom Liquid sections and pixel-perfect storefronts from Figma, using JavaScript, SCSS and GSAP animations.
 
-🔥 What I will do:
+### What I do
+- Full store builds and custom sections from designs: responsive, semantic HTML, BEM
+- Custom features: product configurators, advanced collection filters, a custom design tool with Printful API
+- Metafields, metaobjects, JSON templates, multilingual setups
+- SEO and performance improvements, post-launch support
 
-🔹 *Shopify theme development.*
+### How I work
+- Shopify CLI, Git, Section Rendering API, REST API
+- Claude Code with Playwright and Shopify Theme Check before delivery; I review all output myself
+- Teamwork with other developers on shared projects
 
-🔹 *Use Liquid, metafields, scheme, JSON templates, and API.*
+### Experience
+- **SPLIT Development**, Shopify Developer: Mar 2024 – Present
+- **GoInteger**, Shopify Developer: Aug 2022 – Mar 2024
+- Earlier: Intertool, InTechSoft, Art-coral (front-end since 2019)
 
-🔹 *Some skills to work with custom Storefronts on Hydrogen/Remix.*
+### Selected work
+Michaud, Orijin, Rara Jewelry, Good Genes, La Petite Labs, K-Beauty Malta, Era69, Nine & Above, Shoppe 815, DockPot, Merch Link and 50+ more client stores
 
-🔹 *Programming in Javascript or React.js. Have experience with Express.js*
+### Skills
+`Shopify` `Liquid` `JavaScript` `HTML` `CSS/SCSS` `BEM` `GSAP` `Figma` `Shopify CLI` `Git` `Jira` `Node/Express`
 
-🔹 *I create RWD with semantic markup and BEM-naming by Figma or XD layout.*
-
-🔹 *Styling on CSS or TailwindCSS, sometimes Sass.*
-
-🔹 *I use Theme-Kit or Shopify-CLI and environment Vite.js.*
-
-🔹 *Teamwork using Git and task managers such as Jira.*
-
-
-  `Shopify`  `Liquid` `Remix` `Tailwind` `CSS/SASS` `Semantic HTML` `BEM` `RWD` `Git` `Figma`
-
-### Working experience
-
-№ | Shopify developer ( freelance ) 1 year 5 months
----|---
-1 | 🔹Shopify theme development.  Create an Add-on on Express/Cloudinary with a REST to the Printful.🔹Markup by XD layout. RWD.  Teamwork in Git.
-2 | *Shopify + Liquid + Remix + Printful + Cloudinary + Node + REST + Express + Vercel + Git*
-
-№ | Front-end developer ( Intertool ) 4 months
----|---
-1 | 🔹Improving existing sites.  Adapting for mobile devices.  Development of new functionality. 🔹Simple work with PHP.  Markup by Figma layout.  Teamwork in Git.
-
-2 | *Markup + BEM + Scss + Git + Gitlab + Gulp + Php + Figma*
-
-№ | Junior Shopify developer ( InTechSoft ) 4 months
----|---
-1 | 🔹Internship. Learning eCommerce,  Shopify, Liquid, and Jira. 🔹Working with the project manager and a weekly report to the supervisor (demonstration work).
-2 | *Shopify + Liquid + Markup + Git + Jira*
-
-№ | Junior Front-end developer ( Art-coral ) 2 years
----|---
-1 | 🔹Drupal development. Markup. Working with REST.  Content management.  Prototyping in Figma. 🔹Manual testing of a mobile app.
-2 | *Drupal + Markup + Twig + jQuery + REST + Gulp + Figma + Jira + Photoshop*
-
-<details>
-  <summary><h3>Summary<h3></summary>
-  <ul>
-    <li>English: Pre-Intermediate.</li>
-  </ul>
-</details>
+### Languages
+English: Pre-Intermediate · Ukrainian, Russian: native
