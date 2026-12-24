@@ -30,7 +30,7 @@ I build Online Store 2.0 themes, custom Liquid sections and pixel-perfect storef
 Michaud, Orijin, Rara Jewelry, Good Genes, La Petite Labs, K-Beauty Malta, Era69, Nine & Above, Shoppe 815, DockPot, Merch Link and 50+ more client stores
 
 ### Skills
-`Shopify` `Liquid` `JavaScript` `HTML` `CSS/SCSS` `BEM` `GSAP` `Figma` `Shopify CLI` `Git` `Jira` `Node/Express`
+`Shopify` `Liquid` `JavaScript` `HTML` `CSS/SCSS` `BEM` `GSAP` `Figma` `Shopify CLI` `Git` `API`
 
 ### Languages
 English: Pre-Intermediate · Ukrainian, Russian: native
