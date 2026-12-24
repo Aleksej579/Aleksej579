@@ -36,4 +36,4 @@ Michaud, Orijin, Rara Jewelry, Good Genes, La Petite Labs, K-Beauty Malta, Era69
 English: Pre-Intermediate · Ukrainian, Russian: native
 
 
-📄 [Resume](https://app.notion.com/p/Aleksej-Eremenko-Frontend-Shopify-3db8682ebb9680f489b2f97203c90ed0)
+📄 [Resume](https://wakeful-couch-67a.notion.site/Aleksej-Eremenko-Frontend-Shopify-3db8682ebb9680f489b2f97203c90ed0)
